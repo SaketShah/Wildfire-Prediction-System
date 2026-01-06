@@ -49,3 +49,40 @@ The project demonstrates a complete **end-to-end ML pipeline** including preproc
 - **Latitude & Longitude** – Geographic location
 - **Date (Temporal Features)** – Seasonality and fire patterns
 - **Confidence** – Reliability of fire detection
+
+- ##  Challenges Faced
+- **Class imbalance** in wildfire occurrence data, making fire detection more difficult than no-fire prediction  
+- **High feature correlation**, which reduced the effectiveness of linear models  
+- **Temporal dependency** in wildfire patterns, requiring careful handling of date-related features  
+- **Recall vs Precision trade-off** in classification, where reducing false alarms increased missed fire events  
+
+---
+
+##  Future Enhancements
+- Integrate **weather variables** such as temperature, wind speed, and humidity  
+- Apply **spatio-temporal deep learning models** (e.g., CNN-LSTM) for improved forecasting  
+- Extend predictions beyond California to enable **multi-region wildfire modeling**  
+- Deploy the model using **Streamlit or Flask** for real-time inference  
+
+---
+
+##  Applicability
+- Currently trained on **California wildfire data**  
+- The modeling framework is **region-agnostic** and can be adapted to other geographic locations with relevant data  
+
+---
+
+##  Tech Stack
+- Python  
+- Pandas, NumPy  
+- Scikit-learn  
+- XGBoost, CatBoost  
+- Matplotlib, Seaborn  
+
+---
+
+## Author
+**Saket Shah**  
+Postgraduate Student – Artificial Intelligence & Data Analytics  
+
+
